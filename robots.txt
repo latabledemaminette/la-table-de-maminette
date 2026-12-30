@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://celena.latabledemaminette.workers.dev/sitemap.xml
