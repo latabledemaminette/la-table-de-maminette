@@ -1,0 +1,6 @@
+La table de Maminette - site vitrine
+
+index.html : page autonome, images integrees, aucune dependance Muse.
+Polices chargees depuis Google Fonts (gratuit).
+Hebergement prevu : Cloudflare Pages (gratuit), adresse latabledemaminette.pages.dev ou domaine personnel.
+Deploiement : deposer ce dossier tel quel, ou connecter le depot GitHub a Cloudflare Pages pour publier automatiquement chaque modification.
